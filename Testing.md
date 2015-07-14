@@ -36,7 +36,7 @@ Test 2: Moving Human
 A human will move left and right in-between the robot and its goal while the robot travels to the goal and back again with no social navigation layers enabled.  
          
 **Results**         
-
+When 
 ![Test 2 with no layers](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_no.png?raw=true)
 
 ###Proxemic
