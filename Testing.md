@@ -1,5 +1,5 @@
-Simulator
-=========
+Simulator Testing
+=================
 Test 1: Still Human
 -------------------
 ###No Layers
@@ -37,24 +37,28 @@ A human will move left and right in-between the robot and its goal while the rob
          
 **Results**         
 
+![Test 2 with no layers](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_no.png?raw=true)
 
 ###Proxemic
 A human will move left and right in-between the robot and its goal while the robot travels to the goal and back again with the Proxemic layer enabled.       
      
 **Results**           
 
+![Test 2 with Proxemic layer](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_Pro.png?raw=true)
 
 ###Passing
 A human will move left and right in-between the robot and its goal while the robot travels to the goal and back again with the Passing layer enabled.  
      
 **Results**            
 
+![Test 2 with Passing layer](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_pass.png?raw=true)
 
 ###Combination
 A human will move left and right in-between the robot and its goal while the robot travels to the goal and back again with both social navigation layers enabled.   
  
 **Results**          
 
+![Test 2 with both layers](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_both.png?raw=true)
 
-Robot
-=====
+Robot Testing
+=============
