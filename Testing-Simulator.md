@@ -43,7 +43,7 @@ The robot created the path straight to the goal but as the human moved through t
 A human will move left and right in-between the robot and its goal while the robot travels to the goal and back again with the Proxemic layer enabled.       
      
 **Results**           
-
+The robot found a path going straight to the goal but when the human started moving its inflation created by the velocity 
 ![Test 2 with Proxemic layer](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_Pro.png?raw=true)
 
 ###Passing
@@ -59,6 +59,3 @@ A human will move left and right in-between the robot and its goal while the rob
 **Results**          
 
 ![Test 2 with both layers](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_both.png?raw=true)
-
-Robot Testing
-=============
