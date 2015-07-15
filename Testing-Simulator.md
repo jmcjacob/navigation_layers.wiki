@@ -27,7 +27,7 @@ The robot created the path straight to the goal but as the human moved through t
 ![Test 2 with no layers](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_no.png?raw=true)
 
 ###Proxemic       
-The robot found a path going straight to the goal but when the human started moving its inflation created by the velocity 
+The robot found a path going straight to the goal but when the human started moving its inflation created by the velocity the path changed to go around the inflation. When the human continued moving the velocity inflation continued to move through the new path. The path was not updated as the 
 ![Test 2 with Proxemic layer](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_Pro.png?raw=true)
 
 ###Passing
