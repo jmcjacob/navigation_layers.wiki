@@ -36,7 +36,7 @@ Test 2: Moving Human
 A human will move left and right in-between the robot and its goal while the robot travels to the goal and back again with no social navigation layers enabled.  
          
 **Results**         
-When 
+The robot created the path straight to the goal but as the human moved through the path it was updated to move around the human. but as the human continued moving they passed through the new path. When the when the human had passed it left the robot on a longer path.
 ![Test 2 with no layers](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_2_no.png?raw=true)
 
 ###Proxemic
