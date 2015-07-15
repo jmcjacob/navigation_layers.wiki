@@ -39,9 +39,10 @@ Test 3: Moving Towards Robot
 ----------------------------
 A human will move towards the robot from its goal while the robot travels to the goal and back again with different combinations of Social Navigation layers enabled.
 ###No Layers
-
+![Test 3 with no layers](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_3_no.png?raw=true)
 ###Proxemic
-
+![Test 3 with Proxemic layer](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_3_Pro.png?raw=true)
 ###Passing
-
+![Test 3 with Passing layer](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_3_pass.png?raw=true)
 ###Combination
+![Test 3 with both layers](https://github.com/jmcjacob/navigation_layers/blob/indigo/Testing_Images/Test_3_both.png?raw=true)
