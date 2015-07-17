@@ -1,9 +1,10 @@
 Simulator Testing
 =================
-Test 1: Still Human
--------------------
+
 **The testing is not accurate because of a velocity bug.**
 
+Test 1: Still Human
+-------------------
 The robot will travel between two points twice while a human stands in-between the points with different combinations of Social Navigation layers enabled.
 ###No Layers      
 The robot put the path through the human but when in range of the local costmap where it updated based on the laser scan and caused the robot to move around the human. When the robot moved away from the human and the human became out of range from the local costmap the global costmap updated the humans position and added inflation. This means now that when the robot is to go back to its original position its global path will go around the previous position of the human.
