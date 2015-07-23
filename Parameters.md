@@ -14,5 +14,5 @@ Proxemic
 Cutoff = 10.0   
 Amplitude = 200.0   
 Covariance = 0.5   
-Factor = 10.0
+Factor = 10.0   
 Keep Time = 0.75
