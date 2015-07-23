@@ -9,3 +9,10 @@
 <b>Factor:</b> scales the velocity.                Default = 5.0
 
 <b>Keep_Time:</b> Pause before clearing leg list.  Default = 0.75
+
+Proxemic
+Cutoff = 10.0
+Amplitude = 200.0
+Covariance = 0.5
+Factor = 10.0
+Keep Time = 0.75
