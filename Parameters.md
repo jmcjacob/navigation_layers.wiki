@@ -10,15 +10,18 @@
 
 <b>Keep_Time:</b> Pause before clearing leg list.  Default = 0.75
 
-Proxemic   
+**Proxemic**   
 Cutoff = 10.0   
-Amplitude = 200.0   
-Covariance = 0.5   
-Factor = 10.0   
+Amplitude = 254.0   
+Covariance = 0.3   
+Factor = 8.0   
 Keep Time = 0.75
 
-Passing   
-Factor = 10.0
+**Passing**   
+Amplitude = 150.0
 
-Move-Base   
-update = (same as the costmap update)
+**Global Planner**   
+Cost factor = 1.5
+
+**Move Base**   
+Planner Frequency = 10.0
