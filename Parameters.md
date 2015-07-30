@@ -10,6 +10,9 @@
 
 <b>Keep_Time:</b> Pause before clearing leg list.  Default = 0.75
 
+Global Costmap
+##############
+
 **Proxemic**   
 Cutoff = 10.0   
 Amplitude = 254.0   
