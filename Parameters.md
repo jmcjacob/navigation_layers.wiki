@@ -16,7 +16,7 @@ Global Costmap
 **Proxemic**   
 Cutoff = 10.0   
 Amplitude = 254.0   
-Covariance = 0.3   
+Covariance = 0.36   
 Factor = 8.0   
 Keep Time = 0.75
 
